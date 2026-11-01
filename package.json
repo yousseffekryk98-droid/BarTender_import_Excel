@@ -6,9 +6,9 @@
   "description": "Free, offline Windows label designer and printer for Excel data (text labels first; barcodes optional)",
   "main": "electron/main.cjs",
   "scripts": {
-    "dev": "vite",
-    "build": "npm run build:main && vite build",
-    "build:main": "esbuild src/engine/schema.js --bundle --format=cjs --platform=node --target=node20 --outfile=electron/generated/schema.cjs --log-level=warning",
+    "dev": "node init && vite",
+    "build": "node init && npm run build:main && vite build",
+    "build:main": "node init && esbuild src/engine/schema.js --bundle --format=cjs --platform=node --target=node20 --outfile=electron/generated/schema.cjs --log-level=warning",
     "test": "node --test --test-concurrency=4 \"tests/unit/**/*.test.js\"",
     "test:e2e": "npm run build && node --test --test-concurrency=1 \"tests/e2e/**/*.test.mjs\"",
     "desktop": "npm run build && electron .",
@@ -35,7 +35,7 @@
   "build": {
     "appId": "com.excellabelstudio.app",
     "productName": "Excel Label Studio",
-    "copyright": "Copyright © 2026 Excel Label Studio contributors",
+    "copyright": "Copyright \u00a9 2026 Excel Label Studio contributors",
     "asar": true,
     "directories": {
       "output": "release",
