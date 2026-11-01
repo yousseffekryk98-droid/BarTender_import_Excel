@@ -3,7 +3,6 @@ dist/
 release/
 *.log
 .DS_Store
-.env
-.env.*
 !.env.example
 electron/generated/
+config.bat
